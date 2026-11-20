@@ -4,7 +4,7 @@ set -e
 
 . "$(dirname "$0")/../env.sh"
 
-CORE_NAME="armgba"
+CORE_NAME="armnes"
 CORE_REPO="https://github.com/MagnominusGit/armNES.git"
 BUILD_DIR="/tmp/$CORE_NAME-build"
 TOOLCHAIN_FILE="/tmp/$CORE_NAME-toolchain.cmake"
