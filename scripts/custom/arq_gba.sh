@@ -4,8 +4,8 @@ set -e
 
 . "$(dirname "$0")/../env.sh"
 
-CORE_NAME="armgba"
-CORE_REPO="https://github.com/Jacob-Matthew-Cook/armGBA.git"
+CORE_NAME="arq_gba"
+CORE_REPO="https://github.com/Jacob-Matthew-Cook/arqGBA.git"
 BUILD_DIR="/tmp/$CORE_NAME-build"
 TOOLCHAIN_FILE="/tmp/$CORE_NAME-toolchain.cmake"
 
