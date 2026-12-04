@@ -5,7 +5,7 @@ set -e
 . "$(dirname "$0")/../env.sh"
 
 CORE_NAME="arq_nes"
-CORE_REPO="https://github.com/MagnominusGit/arqNES.git"
+CORE_REPO="https://github.com/Arqulation/arqNES.git"
 BUILD_DIR="/tmp/$CORE_NAME-build"
 TOOLCHAIN_FILE="/tmp/$CORE_NAME-toolchain.cmake"
 
