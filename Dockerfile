@@ -16,6 +16,8 @@ RUN apt-get update && \
     zip \
     cmake \
     curl \
+    cc65 \
+    python3 \
     clang \
     meson \
     rsync \
