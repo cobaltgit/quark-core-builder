@@ -30,7 +30,7 @@ EOF
 
 cd /tmp
 rm -rf "$CORE_NAME"
-git clone "$CORE_REPO" "$CORE_NAME"
+git clone --recursive "$CORE_REPO" "$CORE_NAME"
 
 cd "$CORE_NAME"
 
